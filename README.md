@@ -12,15 +12,15 @@ I build Java desktop applications and Python web applications, and I’m particu
 
 An interactive finite automata workspace for defining machines, visualizing transitions, and exploring string acceptance through step-by-step simulation. Supports DFA union, intersection, complement, and batch string testing, with separate model, application logic, and interface layers. [Open the workspace →](https://Adam-Ahmed1.github.io/automata-lab/) · [Project overview →](https://Adam-Ahmed1.github.io/projects/automata-lab/)
 
+### [Mishwar – Delivery Marketplace ↗](https://github.com/Adam-Ahmed1/magym-logistics)
+**Python · Flask · SQL Server · T-SQL** | September–December 2026
+
+Built a delivery platform for customers, partners, riders, and admins in a five-person team. Helped implement a 25-table SQL Server database with stored procedures, functions, and views, passing all 108 public tests, and developed much of the Flask website, including report charts, CSV exports, and an English/Egyptian Arabic interface. [Project walkthrough →](https://Adam-Ahmed1.github.io/projects/magym-logistics/)
+
 ### [DooR DasH Game ↗](https://github.com/Adam-Ahmed1/doordash-board-game)
 **Java · OOP · JUnit 4 · Git · GitHub** | February–May 2026
 
 Led the design and implementation of a Java board game across three development milestones, covering game logic and a graphical interface. Modeled game entities using class hierarchies, interfaces, and polymorphism, with exception handling to enforce game rules and handle invalid actions. [Project walkthrough →](https://Adam-Ahmed1.github.io/projects/doordash/)
-
-### [CS50 Finance and Stocks ↗](https://github.com/Adam-Ahmed1/cs50-finance)
-**Python · Flask · SQLite3 · Jinja · Bootstrap** | December 2022–January 2023
-
-Built a stock-trading simulator with registration, session-based authentication, stock quotes, and simulated purchases and sales. Used SQLite to store accounts, cash balances, and transactions, supporting portfolio views and transaction history. Added password changes, simulated cash deposits, and trading shortcuts. [Project walkthrough →](https://Adam-Ahmed1.github.io/projects/cs50-finance/)
 
 ## Toolkit
 

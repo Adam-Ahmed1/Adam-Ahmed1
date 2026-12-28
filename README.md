@@ -8,7 +8,7 @@ I build Java desktop applications and Python web applications, and I’m particu
 ## Selected projects
 
 ### [Automata Lab ↗](https://github.com/Adam-Ahmed1/automata-lab)
-**JavaScript · HTML/CSS · SVG** | September 2026–Present
+**JavaScript · HTML/CSS · SVG** | September–December 2026
 
 An interactive finite automata workspace for defining machines, visualizing transitions, and exploring string acceptance through step-by-step simulation. Supports DFA union, intersection, complement, and batch string testing, with separate model, application logic, and interface layers. [Open the workspace →](https://Adam-Ahmed1.github.io/automata-lab/) · [Project overview →](https://Adam-Ahmed1.github.io/projects/automata-lab/)
 
